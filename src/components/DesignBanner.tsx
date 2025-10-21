@@ -1,7 +1,7 @@
 import React from 'react';
 
 // Import image
-import bannerImage from '../assets/images/banner/image-3.png';
+import bannerImage from '../assets/images/banner/family-1.png';
 
 const DesignBanner: React.FC = () => {
   return (
@@ -31,18 +31,19 @@ const DesignBanner: React.FC = () => {
                   paddingLeft: '16px',
                 }}
               >
-                A Royal Coffee Experience
+                Everyday Comfort
               </span>
             </div>
 
             {/* Main Title */}
-            <h2 className="text-white font-medium text-2xl sm:text-3xl md:text-4xl lg:text-3xl xl:text-3xl mb-6 leading-tight">
-              Crafted for Coffee Lovers
+            <h2 className="text-white font-regular text-2xl sm:text-3xl md:text-4xl lg:text-3xl xl:text-3xl mb-6 leading-tight">
+              Ready for Every Journey
             </h2>
 
             {/* Description */}
             <p className="text-white/70 text-sm sm:text-base md:text-lg leading-relaxed">
-              A Bridgerton-inspired collection blending Italian tradition, timeless design, and the romance of regal mornings.
+              From carrying books in the classroom to toys at the playground,
+              it’s crafted for durability and comfort all day long
             </p>
           </div>
         </div>
